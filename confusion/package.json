@@ -3,22 +3,13 @@
   "version": "0.1.0",
   "private": true,
   "dependencies": {
-    "@testing-library/jest-dom": "^4.2.4",
-    "@testing-library/react": "^9.3.2",
-    "@testing-library/user-event": "^7.1.2",
-    "bootstrap": "4.0.0",
-    "bootstrap-social": "5.1.1",
-    "cross-fetch": "^3.0.5",
+    "bootstrap": "4.6.2",
     "font-awesome": "4.7.0",
-    "prop-types": "15.6.0",
-    "react": "^16.13.1",
-    "react-animation-components": "3.0.0",
-    "react-dom": "^16.13.1",
-    "react-popper": "0.9.2",
+    "react": "^16.14.0",
+    "react-dom": "^16.14.0",
     "react-redux": "5.0.7",
     "react-redux-form": "1.16.8",
     "react-router-dom": "4.2.2",
-    "react-scripts": "3.4.1",
     "react-transition-group": "2.3.0",
     "reactstrap": "5.0.0",
     "redux": "3.7.2",
@@ -26,37 +17,19 @@
     "redux-thunk": "2.2.0"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject"
+    "start": "vite --host 127.0.0.1 --port 3000",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "vitest run",
+    "test:watch": "vitest"
   },
-  "eslintConfig": {
-    "extends": "react-app"
+  "engines": {
+    "node": ">=22.22.2 <23"
   },
-  "browserslist": {
-    "production": [
-      ">0.2%",
-      "not dead",
-      "not op_mini all"
-    ],
-    "development": [
-      "last 1 chrome version",
-      "last 1 firefox version",
-      "last 1 safari version"
-    ]
-  },
-  "resolutions": {
-    "**/react-dev-utils/cross-spawn": "7.1.2",
-    "**/react-dev-utils/shell-quote": "1.11.0",
-    "**/babel-preset-react-app/@babel/runtime": "7.29.17",
-    "**/webpack-dev-server/selfsigned": "2.4.1",
-    "**/request/form-data": "2.5.6",
-    "**/react-dev-utils/loader-utils": "1.4.2",
-    "**/adjust-sourcemap-loader/loader-utils": "1.4.2",
-    "**/resolve-url-loader/loader-utils": "1.4.2",
-    "**/loader-fs-cache/mkdirp": "0.5.6",
-    "**/react-dev-utils/recursive-readdir": "2.2.3",
-    "**/adjust-sourcemap-loader/object-path": "0.11.8"
+  "devDependencies": {
+    "@vitejs/plugin-react": "6.3.1",
+    "jsdom": "31.0.1",
+    "vite": "8.4.2",
+    "vitest": "5.1.2"
   }
 }
