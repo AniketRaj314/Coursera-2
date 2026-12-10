@@ -45,5 +45,18 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "resolutions": {
+    "**/react-dev-utils/cross-spawn": "7.1.2",
+    "**/react-dev-utils/shell-quote": "1.11.0",
+    "**/babel-preset-react-app/@babel/runtime": "7.29.17",
+    "**/webpack-dev-server/selfsigned": "2.4.1",
+    "**/request/form-data": "2.5.6",
+    "**/react-dev-utils/loader-utils": "1.4.2",
+    "**/adjust-sourcemap-loader/loader-utils": "1.4.2",
+    "**/resolve-url-loader/loader-utils": "1.4.2",
+    "**/loader-fs-cache/mkdirp": "0.5.6",
+    "**/react-dev-utils/recursive-readdir": "2.2.3",
+    "**/adjust-sourcemap-loader/object-path": "0.11.8"
   }
 }
